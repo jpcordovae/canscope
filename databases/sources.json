@@ -1,0 +1,82 @@
+[
+ {
+  "name": "opendbc",
+  "repo": "commaai/opendbc",
+  "license": "MIT",
+  "commit": "0f11193e0e7ee83e6ab190f896a1c563fd9b0c50",
+  "files": 168,
+  "kb": 4792
+ },
+ {
+  "name": "opendbc-archive",
+  "repo": "sunnypilot/opendbc-archive",
+  "license": "MIT",
+  "commit": "529474a50e235db51085d8255b24092009107ccb",
+  "files": 4,
+  "kb": 290
+ },
+ {
+  "name": "tesla-model3dbc",
+  "repo": "joshwardell/model3dbc",
+  "license": "MIT",
+  "commit": "c56c113c353d09b1a5dd57677461f02fe8b7c6ca",
+  "files": 2,
+  "kb": 315
+ },
+ {
+  "name": "tesla-teslax",
+  "repo": "tesLAXApp/tesLAX-DBCs",
+  "license": "CC-BY-SA-4.0",
+  "commit": "9ad39da0abdaf43907048b4a25972a57c8fdefe8",
+  "files": 11,
+  "kb": 3870
+ },
+ {
+  "name": "nissan-leaf",
+  "repo": "dalathegreat/leaf_can_bus_messages",
+  "license": "GPL-3.0",
+  "commit": "6eca0f8d2f2103412b160f241f7e14e9181fecad",
+  "files": 7,
+  "kb": 232
+ },
+ {
+  "name": "hyundai-kona-ev",
+  "repo": "projectgus/kona-ev-dbc",
+  "license": "MIT",
+  "commit": "0b569b9ce00faedf560e694f4215d6b189a4fc69",
+  "files": 5,
+  "kb": 46
+ },
+ {
+  "name": "mazda-nd",
+  "repo": "berumiya/CAN_DBC_6thGenMazda",
+  "license": "CC-BY-4.0",
+  "commit": "3f54198ed2d264142ad6b1b4027334978b26b684",
+  "files": 3,
+  "kb": 39
+ },
+ {
+  "name": "bmw-e39-e90",
+  "repo": "nberlette/canbus",
+  "license": "MIT",
+  "commit": "719953b664d18872c55ac1497b9a7a6a272dffed",
+  "files": 6,
+  "kb": 57
+ },
+ {
+  "name": "savvycan-examples",
+  "repo": "collin80/SavvyCAN",
+  "license": "MIT",
+  "commit": "39045e315d5993e406ddfce0295182cb221c87f9",
+  "files": 4,
+  "kb": 273
+ },
+ {
+  "name": "smart-450",
+  "repo": "smarteng21/SmartCarDBC",
+  "license": "MIT",
+  "commit": "0d5e8eeaa22cf8c12f9cce11ecb931b126a7870a",
+  "files": 2,
+  "kb": 8
+ }
+]

@@ -1,0 +1,37 @@
+VERSION "canscope demo network"
+
+NS_ :
+
+BS_:
+
+BU_: ENGINE CHASSIS BODY TESTER
+
+BO_ 192 EngineData: 8 ENGINE
+ SG_ EngineSpeed : 7|16@0+ (1,0) [0|8000] "rpm" TESTER
+ SG_ ThrottlePosition : 23|8@0+ (1,0) [0|100] "%" TESTER
+ SG_ CoolantTemp : 31|8@0+ (1,-40) [-40|215] "degC" TESTER
+
+BO_ 416 WheelSpeeds: 8 CHASSIS
+ SG_ WheelSpeedFL : 7|16@0+ (0.01,0) [0|655.35] "km/h" TESTER
+ SG_ WheelSpeedFR : 23|16@0+ (0.01,0) [0|655.35] "km/h" TESTER
+ SG_ WheelSpeedRL : 39|16@0+ (0.01,0) [0|655.35] "km/h" TESTER
+ SG_ WheelSpeedRR : 55|16@0+ (0.01,0) [0|655.35] "km/h" TESTER
+
+BO_ 752 BodyStatus: 4 BODY
+ SG_ HeadlightsOn : 0|1@1+ (1,0) [0|1] "" TESTER
+ SG_ OverspeedWarning : 1|1@1+ (1,0) [0|1] "" TESTER
+ SG_ RollingCounter : 8|8@1+ (1,0) [0|15] "" TESTER
+ SG_ Checksum : 24|8@1+ (1,0) [0|255] "" TESTER
+
+BO_ 2364539904 EEC1: 8 ENGINE
+ SG_ EngineSpeed : 24|16@1+ (0.125,0) [0|8031.875] "rpm" TESTER
+
+BO_ 2566844672 CCVS: 8 ENGINE
+ SG_ WheelBasedVehicleSpeed : 8|16@1+ (0.00390625,0) [0|250.996] "km/h" TESTER
+
+CM_ BO_ 192 "Engine status, 10 ms";
+CM_ SG_ 192 CoolantTemp "Engine coolant temperature";
+CM_ SG_ 2364539904 EngineSpeed "SAE J1939 EEC1 engine speed (SPN 190)";
+CM_ SG_ 2566844672 WheelBasedVehicleSpeed "SAE J1939 CCVS wheel-based vehicle speed (SPN 84)";
+VAL_ 752 HeadlightsOn 0 "Off" 1 "On" ;
+VAL_ 752 OverspeedWarning 0 "Normal" 1 "Overspeed" ;

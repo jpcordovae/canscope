@@ -1,0 +1,5234 @@
+[
+ {
+  "make": "Acura",
+  "model": "ADX",
+  "years": [
+   2025,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "ILX",
+  "years": [
+   2016,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "ILX",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "ILX (Nidec radar)",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/acura_ilx_2016_nidec.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "MDX",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "MDX",
+  "years": [
+   2025,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "RDX",
+  "years": [
+   2016,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/acura_rdx_2018_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "RDX",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/acura_rdx_2020_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "RDX",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/acura_rdx_2020_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "TLX",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Acura",
+  "model": "TLX",
+  "years": [
+   2025,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Alfa Romeo",
+  "model": "Giulia / Stelvio (Giorgio platform)",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/fca_giorgio.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "Audi",
+  "model": "A3",
+  "years": [
+   2014,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Audi",
+  "model": "A3 Sportback e-tron",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Audi",
+  "model": "Q2",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Audi",
+  "model": "Q3",
+  "years": [
+   2019,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Audi",
+  "model": "Q5",
+  "years": [
+   2013,
+   2017
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mlb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Audi",
+  "model": "RS3",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Audi",
+  "model": "S3",
+  "years": [
+   2015,
+   2017
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "BMW",
+  "model": "1 / 3 Series (E8x / E9x)",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/bmw_e9x_e8x.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "BMW",
+  "model": "3 Series (E90)",
+  "years": [
+   2005,
+   2012
+  ],
+  "dbc": [
+   "bmw-e39-e90/dbc/bmw-e90.dbc"
+  ],
+  "notes": "nberlette/canbus, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "BMW",
+  "model": "5 Series (E39)",
+  "years": [
+   1995,
+   2003
+  ],
+  "dbc": [
+   "bmw-e39-e90/dbc/bmw-e39.dbc"
+  ],
+  "notes": "nberlette/canbus, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "BYD",
+  "model": "Atto 3",
+  "years": [
+   2022,
+   2025
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/byd_atto3.dbc"
+  ],
+  "notes": "opendbc (byd); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Buick",
+  "model": "LaCrosse",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Buick",
+  "model": "Regal Essence",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "CUPRA",
+  "model": "Ateca",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "CUPRA",
+  "model": "Born",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/vw_meb_2024_generated.dbc",
+   "opendbc/generated/vw_meb_generated.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Cadillac",
+  "model": "ATS Premium Performance",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Cadillac",
+  "model": "CT6",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/cadillac_ct6_powertrain.dbc",
+   "opendbc/opendbc/dbc/cadillac_ct6_chassis.dbc",
+   "opendbc/opendbc/dbc/cadillac_ct6_object.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "Cadillac",
+  "model": "Escalade",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Cadillac",
+  "model": "Escalade ESV",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Cadillac",
+  "model": "Escalade ESV",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Cadillac",
+  "model": "XT4",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Bolt EUV",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Bolt EV",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Equinox",
+  "years": [
+   2019,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Malibu Premier",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Silverado 1500",
+  "years": [
+   2020,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Trailblazer",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Traverse",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Volt",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Volt",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chrysler",
+  "model": "Pacifica",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chrysler",
+  "model": "Pacifica",
+  "years": [
+   2019,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chrysler",
+  "model": "Pacifica",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chrysler",
+  "model": "Pacifica Hybrid",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Chrysler",
+  "model": "Pacifica Hybrid",
+  "years": [
+   2019,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Dodge",
+  "model": "Durango",
+  "years": [
+   2020,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Bronco Sport",
+  "years": [
+   2021,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "CGEA 1.2 platform vehicles",
+  "years": [
+   2011,
+   2011
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_cgea1_2_ptcan_2011.dbc",
+   "opendbc/opendbc/dbc/ford_cgea1_2_bodycan_2011.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Escape",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Escape",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Expedition",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Explorer",
+  "years": [
+   2020,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "F-150",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Focus",
+  "years": [
+   2018,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Fusion",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_fusion_2018_pt.dbc",
+   "opendbc/opendbc/dbc/ford_fusion_2018_adas.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Kuga",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Kuga Hybrid",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Kuga Plug-in Hybrid",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Maverick",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Maverick",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Mustang Mach-E",
+  "years": [
+   2021,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ford",
+  "model": "Ranger",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "GMC",
+  "model": "Acadia",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "GMC",
+  "model": "Sierra 1500",
+  "years": [
+   2020,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "GMC",
+  "model": "Yukon",
+  "years": [
+   2019,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "GWM",
+  "model": "Haval H6 PHEV",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/gwm_haval_h6_phev_2024.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G70",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G70",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G70",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G80",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G80",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G80 (2.5T Advanced Trim, with HDA II)",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "G90",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV60 (Advanced Trim)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV60 (Performance Trim)",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV70 (2.5T Trim, without HDA II)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV70 (3.5T Trim, without HDA II)",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV70 Electrified (Australia Only)",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV70 Electrified (with HDA II)",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Genesis",
+  "model": "GV80",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Holden",
+  "model": "Astra",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/gm_global_a_powertrain_generated.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_object.dbc",
+   "opendbc/opendbc/dbc/gm_global_a_chassis.dbc"
+  ],
+  "notes": "opendbc (gm); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Accord",
+  "years": [
+   2018,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Accord",
+  "years": [
+   2023,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Accord Hybrid",
+  "years": [
+   2018,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Accord Hybrid",
+  "years": [
+   2023,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "CR-V",
+  "years": [
+   2015,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/honda_crv_touring_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "CR-V",
+  "years": [
+   2017,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc",
+   "opendbc/generated/honda_crv_ex_2017_body_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "CR-V",
+  "years": [
+   2023,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "CR-V Hybrid",
+  "years": [
+   2017,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "CR-V Hybrid",
+  "years": [
+   2023,
+   2027
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "City (Brazil only)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic",
+  "years": [
+   2016,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_touring_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic",
+  "years": [
+   2022,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic Hatchback",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic Hatchback",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic Hatchback",
+  "years": [
+   2022,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic Hatchback Hybrid",
+  "years": [
+   2025,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic Hatchback Hybrid (Europe only)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Civic Hybrid",
+  "years": [
+   2025,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Clarity Hybrid",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/honda_clarity_hybrid_2018_can_generated.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Fit",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Freed",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "HR-V",
+  "years": [
+   2019,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "HR-V",
+  "years": [
+   2023,
+   2027
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Insight",
+  "years": [
+   2019,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/honda_insight_ex_2019_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Inspire",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/honda_civic_hatchback_ex_2017_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "N-Box",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/acura_rdx_2020_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Odyssey",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/honda_odyssey_exl_2018_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Odyssey",
+  "years": [
+   2021,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/acura_rdx_2020_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Odyssey (Singapore)",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/honda_odyssey_twn_2018_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Odyssey (Taiwan)",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/honda_odyssey_twn_2018_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Passport",
+  "years": [
+   2019,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Passport",
+  "years": [
+   2026,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Pilot",
+  "years": [
+   2016,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Pilot",
+  "years": [
+   2023,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Pilot",
+  "years": [
+   2026,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_common_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Prelude",
+  "years": [
+   2026,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/honda_bosch_radarless_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "Ridgeline",
+  "years": [
+   2017,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/acura_ilx_2016_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Honda",
+  "model": "e",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/acura_rdx_2020_can_generated.dbc"
+  ],
+  "notes": "opendbc (honda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hongqi",
+  "model": "HS5",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/hongqi_hs5.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Azera",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Azera Hybrid",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Azera Hybrid",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Custin",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Elantra",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Elantra",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Elantra",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Elantra GT",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Elantra Hybrid",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Generic (older platforms)",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc-archive/opendbc/dbc/hyundai_kia_generic.dbc"
+  ],
+  "notes": "sunnypilot/opendbc-archive, MIT licence; community reverse-engineered; model years not stated in the source"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Genesis",
+  "years": [
+   2015,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq 5 (Southeast Asia and Europe only)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq 5 (with HDA II)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq 5 (without HDA II)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq 6 (with HDA II)",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq 6 (without HDA II)",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Electric",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Electric",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Hybrid",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Hybrid",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Plug-in Hybrid",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Plug-in Hybrid",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona Electric",
+  "years": [
+   2018,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona Electric",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "hyundai-kona-ev/pcan.dbc",
+   "hyundai-kona-ev/ccan.dbc",
+   "hyundai-kona-ev/bcan.dbc",
+   "hyundai-kona-ev/comp_can.dbc"
+  ],
+  "notes": "projectgus/kona-ev-dbc, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona Electric",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona Electric (with HDA II, Korea only)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona Hybrid",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Nexo",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Palisade",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Palisade",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_palisade_2023_generated.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Santa Cruz",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "years": [
+   2007,
+   2007
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/hyundai_santafe_2007.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "years": [
+   2019,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Santa Fe Hybrid",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Santa Fe Plug-in Hybrid",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Sonata",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Sonata",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Sonata Hybrid",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Staria",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Tucson",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Tucson",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Tucson",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Tucson Diesel",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Tucson Hybrid",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Tucson Plug-in Hybrid",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "Veloster",
+  "years": [
+   2019,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "i30",
+  "years": [
+   2014,
+   2014
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/hyundai_i30_2014.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Hyundai",
+  "model": "i30",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Jeep",
+  "model": "Cherokee",
+  "years": [
+   2019,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/chrysler_cusw.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Jeep",
+  "model": "Grand Cherokee",
+  "years": [
+   2016,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Jeep",
+  "model": "Grand Cherokee",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Carnival",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Carnival (China only)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Ceed",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Ceed Plug-in Hybrid",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "EV6 (Southeast Asia only)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "EV6 (with HDA II)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "EV6 (without HDA II)",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Forte",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Forte",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Generic (older platforms)",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc-archive/opendbc/dbc/hyundai_kia_generic.dbc"
+  ],
+  "notes": "sunnypilot/opendbc-archive, MIT licence; community reverse-engineered; model years not stated in the source"
+ },
+ {
+  "make": "Kia",
+  "model": "K5",
+  "years": [
+   2021,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "K5 Hybrid",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "K7",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "K8 Hybrid (with HDA II)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV (with HDA II)",
+  "years": [
+   2024,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV (without HDA II)",
+  "years": [
+   2023,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Hybrid",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Hybrid",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Hybrid",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Hybrid",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Plug-in Hybrid",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Plug-in Hybrid",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Plug-in Hybrid",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Niro Plug-in Hybrid",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Optima",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Optima",
+  "years": [
+   2019,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Optima Hybrid",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Optima Hybrid",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Seltos",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sorento",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sorento",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sorento",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sorento Hybrid",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sorento Plug-in Hybrid",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sportage",
+  "years": [
+   2023,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sportage Hybrid",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Sportage Plug-in Hybrid",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_canfd_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Stinger",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Stinger",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Kia",
+  "model": "Telluride",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/hyundai_can_generated.dbc"
+  ],
+  "notes": "opendbc (hyundai); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "CT Hybrid",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "ES",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "ES",
+  "years": [
+   2019,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "ES Hybrid",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "ES Hybrid",
+  "years": [
+   2019,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "GS F",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "IS",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "IS",
+  "years": [
+   2022,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "LC",
+  "years": [
+   2024,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "LS",
+  "years": [
+   2018,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "NX",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "NX",
+  "years": [
+   2020,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "NX Hybrid",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "NX Hybrid",
+  "years": [
+   2020,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RC",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RC",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RX",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RX",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RX",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RX Hybrid",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RX Hybrid",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "RX Hybrid",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lexus",
+  "model": "UX Hybrid",
+  "years": [
+   2019,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Lincoln",
+  "model": "Aviator",
+  "years": [
+   2020,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/ford_lincoln_base_pt.dbc"
+  ],
+  "notes": "opendbc (ford); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Luxgen",
+  "model": "S5",
+  "years": [
+   2015,
+   2015
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/luxgen_s5_2015.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "MAN",
+  "model": "TGE",
+  "years": [
+   2017,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "MAN",
+  "model": "eTGE",
+  "years": [
+   2020,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "MG",
+  "model": "5 EV",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mg.dbc"
+  ],
+  "notes": "opendbc (mg); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "3",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_2017.dbc"
+  ],
+  "notes": "opendbc (mazda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "3",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_3_2019.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "6",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_2017.dbc"
+  ],
+  "notes": "opendbc (mazda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "CX-5",
+  "years": [
+   2017,
+   2021
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_2017.dbc"
+  ],
+  "notes": "opendbc (mazda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "CX-5",
+  "years": [
+   2022,
+   2025
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_2017.dbc"
+  ],
+  "notes": "opendbc (mazda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "CX-9",
+  "years": [
+   2016,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_2017.dbc"
+  ],
+  "notes": "opendbc (mazda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "CX-9",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_2017.dbc"
+  ],
+  "notes": "opendbc (mazda); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Mazda",
+  "model": "MX-5 (ND)",
+  "years": [
+   2015,
+   2026
+  ],
+  "dbc": [
+   "mazda-nd/MX5ND_6thGenMazda_HSCAN.dbc",
+   "mazda-nd/MX5ND_6thGenMazda_MSCAN.dbc"
+  ],
+  "notes": "berumiya/CAN_DBC_6thGenMazda, CC-BY-4.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Mazda",
+  "model": "RX-8",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mazda_rx8.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "Mercedes-Benz",
+  "model": "E350",
+  "years": [
+   2010,
+   2010
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/mercedes_benz_e350_2010.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Nissan",
+  "model": "Altima",
+  "years": [
+   2019,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/nissan_x_trail_2017_generated.dbc"
+  ],
+  "notes": "opendbc (nissan); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Nissan",
+  "model": "Leaf",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/nissan_leaf_2018_generated.dbc"
+  ],
+  "notes": "opendbc (nissan); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Nissan",
+  "model": "Leaf (AZE0)",
+  "years": [
+   2013,
+   2017
+  ],
+  "dbc": [
+   "nissan-leaf/EV-can_AZE0.dbc",
+   "nissan-leaf/CAR-can_AZE0.dbc",
+   "nissan-leaf/AV-CAN.dbc",
+   "nissan-leaf/QC-CAN_ALL.dbc"
+  ],
+  "notes": "dalathegreat/leaf_can_bus_messages, GPL-3.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Nissan",
+  "model": "Leaf (ZE0)",
+  "years": [
+   2010,
+   2013
+  ],
+  "dbc": [
+   "nissan-leaf/EV-can_ZE0.dbc",
+   "nissan-leaf/AV-CAN.dbc",
+   "nissan-leaf/QC-CAN_ALL.dbc"
+  ],
+  "notes": "dalathegreat/leaf_can_bus_messages, GPL-3.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Nissan",
+  "model": "Leaf (ZE1)",
+  "years": [
+   2017,
+   2025
+  ],
+  "dbc": [
+   "nissan-leaf/EV-can_ZE1.dbc",
+   "nissan-leaf/QC-CAN_ALL.dbc"
+  ],
+  "notes": "dalathegreat/leaf_can_bus_messages, GPL-3.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Nissan",
+  "model": "Leaf (powertrain, SavvyCAN example)",
+  "years": [
+   2010,
+   2017
+  ],
+  "dbc": [
+   "savvycan-examples/examples/LeafPowertrainBus.dbc"
+  ],
+  "notes": "collin80/SavvyCAN, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Nissan",
+  "model": "Rogue",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/nissan_x_trail_2017_generated.dbc"
+  ],
+  "notes": "opendbc (nissan); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Nissan",
+  "model": "X-Trail",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/nissan_x_trail_2017_generated.dbc"
+  ],
+  "notes": "opendbc (nissan); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Nissan",
+  "model": "Xterra",
+  "years": [
+   2011,
+   2011
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/nissan_xterra_2011.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Opel",
+  "model": "Omega",
+  "years": [
+   2001,
+   2001
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/opel_omega_2001.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Peugeot",
+  "model": "208",
+  "years": [
+   2019,
+   2025
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/psa_aee2010_r3.dbc"
+  ],
+  "notes": "opendbc (psa); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Peugeot",
+  "model": "508",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/psa_aee2010_r3.dbc"
+  ],
+  "notes": "opendbc (psa); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Porsche",
+  "model": "Macan",
+  "years": [
+   2017,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mlb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ram",
+  "model": "1500",
+  "years": [
+   2019,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ram",
+  "model": "2500",
+  "years": [
+   2020,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Ram",
+  "model": "3500",
+  "years": [
+   2019,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/chrysler_pacifica_2017_hybrid_generated.dbc",
+   "opendbc/opendbc/dbc/chrysler_pacifica_2017_hybrid_private_fusion.dbc"
+  ],
+  "notes": "opendbc (chrysler); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Rivian",
+  "model": "R1S",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/rivian_primary_actuator.dbc"
+  ],
+  "notes": "opendbc (rivian); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Rivian",
+  "model": "R1T",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/rivian_primary_actuator.dbc"
+  ],
+  "notes": "opendbc (rivian); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "SEAT",
+  "model": "Alhambra",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_pq.dbc",
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "SEAT",
+  "model": "Ateca",
+  "years": [
+   2016,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "SEAT",
+  "model": "Leon",
+  "years": [
+   2014,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Smart",
+  "model": "Fortwo (450) / Roadster (452)",
+  "years": [
+   1998,
+   2007
+  ],
+  "dbc": [
+   "smart-450/Smart450_452.dbc"
+  ],
+  "notes": "smarteng21/SmartCarDBC, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Subaru",
+  "model": "Ascent",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Ascent",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Crosstrek",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Crosstrek",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Crosstrek",
+  "years": [
+   2024,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Crosstrek Hybrid",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Forester",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_forester_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Forester",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Forester",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Forester Hybrid",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Impreza",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Impreza",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Legacy",
+  "years": [
+   2015,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_outback_2015_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Legacy",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Outback",
+  "years": [
+   2015,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_outback_2015_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Outback",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_outback_2019_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Outback",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "Outback",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "XV",
+  "years": [
+   2018,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Subaru",
+  "model": "XV",
+  "years": [
+   2020,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/subaru_global_2020_hybrid_generated.dbc",
+   "opendbc/generated/subaru_global_2017_generated.dbc"
+  ],
+  "notes": "opendbc (subaru); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model 3 (Model3CAN)",
+  "years": [
+   2017,
+   2023
+  ],
+  "dbc": [
+   "tesla-model3dbc/Model3CAN.dbc"
+  ],
+  "notes": "joshwardell/model3dbc, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model 3 (with HW2.5)",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_model3_party.dbc"
+  ],
+  "notes": "opendbc (tesla); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model 3 (with HW3)",
+  "years": [
+   2019,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_model3_party.dbc"
+  ],
+  "notes": "opendbc (tesla); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model 3 (with HW4)",
+  "years": [
+   2024,
+   2025
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_model3_party.dbc"
+  ],
+  "notes": "opendbc (tesla); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model 3 / Y (tesLAX)",
+  "years": [
+   2017,
+   2026
+  ],
+  "dbc": [
+   "tesla-teslax/DBCs/tesLAX_Model3_CH.dbc",
+   "tesla-teslax/DBCs/tesLAX_Model3_VEH.dbc",
+   "tesla-teslax/DBCs/tesLAX_Model3_shared.dbc"
+  ],
+  "notes": "tesLAXApp/tesLAX-DBCs, CC-BY-SA-4.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model S / X (earlier platform)",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_can.dbc",
+   "opendbc/opendbc/dbc/tesla_powertrain.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model S / X (tesLAX)",
+  "years": [
+   2012,
+   2020
+  ],
+  "dbc": [
+   "tesla-teslax/DBCs/tesLAX_ModelSX_pre2021_CH.dbc",
+   "tesla-teslax/DBCs/tesLAX_ModelSX_pre2021_PT.dbc",
+   "tesla-teslax/DBCs/tesLAX_ModelSX_pre2021_shared.dbc"
+  ],
+  "notes": "tesLAXApp/tesLAX-DBCs, CC-BY-SA-4.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model S / X 2021+ (tesLAX)",
+  "years": [
+   2021,
+   2026
+  ],
+  "dbc": [
+   "tesla-teslax/DBCs/tesLAX_ModelSX_2021plus_CH.dbc",
+   "tesla-teslax/DBCs/tesLAX_ModelSX_2021plus_PT.dbc",
+   "tesla-teslax/DBCs/tesLAX_ModelSX_2021plus_VEH.dbc",
+   "tesla-teslax/DBCs/tesLAX_ModelSX_2021plus_shared.dbc"
+  ],
+  "notes": "tesLAXApp/tesLAX-DBCs, CC-BY-SA-4.0 licence; community reverse-engineered"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model X (with HW4)",
+  "years": [
+   2024,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_model3_party.dbc"
+  ],
+  "notes": "opendbc (tesla); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model Y (Model3CAN)",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "tesla-model3dbc/Model3CAN.dbc"
+  ],
+  "notes": "joshwardell/model3dbc, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model Y (with HW3)",
+  "years": [
+   2020,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_model3_party.dbc"
+  ],
+  "notes": "opendbc (tesla); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Tesla",
+  "model": "Model Y (with HW4)",
+  "years": [
+   2023,
+   2025
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/tesla_model3_party.dbc"
+  ],
+  "notes": "opendbc (tesla); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Think",
+  "model": "City",
+  "years": [
+   2008,
+   2012
+  ],
+  "dbc": [
+   "savvycan-examples/examples/ThinkCity.dbc"
+  ],
+  "notes": "collin80/SavvyCAN, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Toyota",
+  "model": "Alphard",
+  "years": [
+   2019,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Alphard Hybrid",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Avalon",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Avalon",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Avalon",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Avalon",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Avalon Hybrid",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Avalon Hybrid",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "C-HR",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "C-HR",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "C-HR Hybrid",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "C-HR Hybrid",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Camry",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Camry",
+  "years": [
+   2021,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Camry Hybrid",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Camry Hybrid",
+  "years": [
+   2021,
+   2024
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla Cross (Non-US only)",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla Cross Hybrid (Non-US only)",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla Cross Hybrid (Taiwan only)",
+  "years": [
+   2026,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla Hatchback",
+  "years": [
+   2019,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla Hybrid",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Corolla Hybrid (South America only)",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Highlander",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Highlander",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Highlander Hybrid",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Highlander Hybrid",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Mirai",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius",
+  "years": [
+   2010,
+   2010
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/toyota_prius_2010_pt.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius Prime",
+  "years": [
+   2017,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius Prime",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Prius v",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_new_mc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4",
+  "years": [
+   2023,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4 Hybrid",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4 Hybrid",
+  "years": [
+   2017,
+   2018
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4 Hybrid",
+  "years": [
+   2019,
+   2021
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4 Hybrid",
+  "years": [
+   2022,
+   2022
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4 Hybrid",
+  "years": [
+   2023,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_nodsu_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "RAV4 Prime",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_secoc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Sienna",
+  "years": [
+   2018,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_tnga_k_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Sienna",
+  "years": [
+   2021,
+   2026
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_secoc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Yaris (Non-US only)",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_secoc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "Yaris (Non-US only)",
+  "years": [
+   2023,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/toyota_secoc_pt_generated.dbc",
+   "opendbc/opendbc/dbc/toyota_tss2_adas.dbc"
+  ],
+  "notes": "opendbc (toyota); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Toyota",
+  "model": "iQ",
+  "years": [
+   2009,
+   2009
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/toyota_iQ_2009_can.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Arteon",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Arteon R",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Arteon Shooting Brake",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Arteon eHybrid",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Atlas",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Atlas Cross Sport",
+  "years": [
+   2020,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "CC",
+  "years": [
+   2018,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Caddy",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_pq.dbc",
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Caddy Maxi",
+  "years": [
+   2019,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_pq.dbc",
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "California",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Caravelle",
+  "years": [
+   2020,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Crafter",
+  "years": [
+   2017,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf",
+  "years": [
+   2015,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf Alltrack",
+  "years": [
+   2015,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf GTD",
+  "years": [
+   2015,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf GTE",
+  "years": [
+   2015,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf GTI",
+  "years": [
+   2015,
+   2021
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf Mk4",
+  "years": [
+   1997,
+   2006
+  ],
+  "dbc": [
+   "opendbc-archive/opendbc/dbc/vw_golf_mk4.dbc"
+  ],
+  "notes": "sunnypilot/opendbc-archive, MIT licence; community reverse-engineered"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf R",
+  "years": [
+   2015,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Golf SportsVan",
+  "years": [
+   2015,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Grand California",
+  "years": [
+   2019,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/generated/vw_meb_2024_generated.dbc",
+   "opendbc/generated/vw_meb_generated.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "years": [
+   2024,
+   2025
+  ],
+  "dbc": [
+   "opendbc/generated/vw_meb_2024_generated.dbc",
+   "opendbc/generated/vw_meb_generated.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Jetta",
+  "years": [
+   2015,
+   2018
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_pq.dbc",
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Jetta",
+  "years": [
+   2019,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Jetta GLI",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "MQB Evo platform vehicles (Golf 8 family)",
+  "years": [
+   1996,
+   2027
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqbevo.dbc"
+  ],
+  "notes": "opendbc, MIT licence; model years not stated in the source"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Passat",
+  "years": [
+   2015,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Passat Alltrack",
+  "years": [
+   2015,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Passat GTE",
+  "years": [
+   2015,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Passat NMS",
+  "years": [
+   2017,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_pq.dbc",
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Polo",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Polo GTI",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Sharan",
+  "years": [
+   2018,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_pq.dbc",
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "T-Cross",
+  "years": [
+   2021,
+   2021
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "T-Roc",
+  "years": [
+   2018,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Taos",
+  "years": [
+   2022,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Teramont",
+  "years": [
+   2018,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Teramont Cross Sport",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Teramont X",
+  "years": [
+   2021,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Tiguan",
+  "years": [
+   2018,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Tiguan eHybrid",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "Touran",
+  "years": [
+   2016,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "e-Crafter",
+  "years": [
+   2018,
+   2024
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volkswagen",
+  "model": "e-Golf",
+  "years": [
+   2014,
+   2020
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Volvo",
+  "model": "V40",
+  "years": [
+   2017,
+   2017
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/volvo_v40_2017_pt.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Volvo",
+  "model": "V60",
+  "years": [
+   2015,
+   2015
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/volvo_v60_2015_pt.dbc"
+  ],
+  "notes": "opendbc, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Fabia",
+  "years": [
+   2022,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Kamiq",
+  "years": [
+   2021,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Karoq",
+  "years": [
+   2019,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Kodiaq",
+  "years": [
+   2017,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Octavia",
+  "years": [
+   2015,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Octavia RS",
+  "years": [
+   2016,
+   2016
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Octavia Scout",
+  "years": [
+   2017,
+   2019
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Scala",
+  "years": [
+   2020,
+   2023
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ },
+ {
+  "make": "Škoda",
+  "model": "Superb",
+  "years": [
+   2015,
+   2022
+  ],
+  "dbc": [
+   "opendbc/opendbc/dbc/vw_mqb.dbc"
+  ],
+  "notes": "opendbc (volkswagen); community reverse-engineered, MIT licence"
+ }
+]

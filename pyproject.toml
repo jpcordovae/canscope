@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canscope"
+version = "0.4.0"
+description = "Hardware-independent CAN bus analyzer: one driver interface for SLCAN, SocketCAN and python-can hardware"
+readme = "README.md"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+authors = [{ name = "Juan Pablo Córdova Echeverría" }]
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5"]
+
+[project.optional-dependencies]
+gui = ["dearpygui>=2.0"]
+python-can = ["python-can>=4.4"]
+gs_usb = ["pyusb>=1.2", "libusb-package>=1.0"]
+mcp = ["mcp>=2.4,<3; python_version >= '3.11'"]
+dev = ["mcp>=2.4,<3; python_version >= '3.11'", "pytest>=8", "ruff>=0.5", "dearpygui>=2.0"]
+
+[project.scripts]
+canscope = "canscope.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+canscope = ["data/*.dbc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E701"]
